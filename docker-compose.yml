@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  telegram-bot:
+    build: .
+    container_name: telegram-bot
+    restart: unless-stopped
+    environment:
+      - BOT_TOKEN=8738227368:AAHmCff9sj_I-jUElB-NpA8nVG_hwYuW4OI
+    networks:
+      - bot-network
+
+networks:
+  bot-network:
+    driver: bridge
